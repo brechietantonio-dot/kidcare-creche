@@ -1,0 +1,8 @@
+{
+  "name": "KiddieCare - Gestão Inteligente de Creches",
+  "description": "Uma plataforma completa para gestão de creches, comunicação com pais, acompanhamento pedagógico e loja interna integrada.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
